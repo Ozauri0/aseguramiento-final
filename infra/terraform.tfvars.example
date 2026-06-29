@@ -1,0 +1,15 @@
+# Copia este archivo como terraform.tfvars y ajusta los valores según tu entorno.
+
+# libvirt_uri = "qemu:///system"
+# pool_path   = "/var/lib/libvirt/images/pentest-lab"
+# network_cidr = "192.168.123.0/24"
+
+# Nombres de los archivos QCOW2 ya convertidos que residen en el pool_path.
+# disk_kioptrix1 = "Kioptrix_Level_1.qcow2"
+# disk_vulnos2   = "VulnOS_2.qcow2"
+# disk_stapler   = "Stapler.qcow2"
+
+# Recursos asignados
+# memory_low    = 512
+# memory_medium = 1024
+# memory_high   = 1536
